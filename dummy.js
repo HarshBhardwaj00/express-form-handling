@@ -14,11 +14,11 @@ res.send(`<h1>HEY😑</h1>
 
 
 app.get("/contact-us",(req,res,next)=>{
-  res.send(`<form action="/contact-us" method="POST">
+  res.send(`<h1><form action="/contact-us" method="POST">
     <input name="name" placeholder="Name" required>
     <input name="email" type="email" placeholder="Email" required>
     <button>Submit</button>
-  </form>`);
+  </form></h1>`);
 });
 
 app.post("/contact-us",(req,res,next)=>{
